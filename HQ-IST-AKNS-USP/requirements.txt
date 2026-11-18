@@ -1,0 +1,4 @@
+# Qiskit SDK includes qiskit.quantum_info.Statevector; qiskit-aer is NOT required.
+qiskit>=2.2,<3
+numpy>=2.0
+scipy>=1.13

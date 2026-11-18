@@ -1,0 +1,9 @@
+{
+  "input_results": "results",
+  "output_results": "results",
+  "layout": {
+    "baseline": "01_论文实验/PAPER_EXPERIMENTS/paper/1a390598ade7",
+    "soliton_results": "01_论文实验/PAPER_REPORTS/paper/1a390598ade7",
+    "radiation_results": "03_辐射实验/mkdv_hqist_unified_fps"
+  }
+}

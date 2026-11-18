@@ -1,0 +1,25 @@
+{
+  "common": {
+    "discrete_spectrum": {
+      "method": "chebyshev",
+      "cheb_nodes": 224,
+      "validation_nodes": 256,
+      "mapping_a": 0.2,
+      "search_box": [
+        -1.2,
+        1.2,
+        0.12,
+        1.35
+      ],
+      "stability_tol": 2e-05,
+      "jost_residual_tol": 2e-05,
+      "match_tol": 0.0002,
+      "ode_rtol": 2e-11,
+      "ode_atol": 2e-13,
+      "winding_Ns": 2048,
+      "winding_edges": 50,
+      "jost_Ns": 2048,
+      "fingerprint_samples": 4096
+    }
+  }
+}
